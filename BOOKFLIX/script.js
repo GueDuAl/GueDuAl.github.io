@@ -39,9 +39,10 @@ const catalogoArchivos = [
             "EN": "El Iniciado_en.pdf"
         }
     },
-	{
+    {
         id: "The Elements of Baking",
         archivos: {
+            "ES": "The Elements of Baking.pdf",
             "EN": "The Elements of Baking.pdf"
         }
     }
